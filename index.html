@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mega Amina Mustofa Andalan — Lemuru Marine Bio Collagen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#072C33;
+    --teal-900:#0A4750;
+    --teal-700:#106674;
+    --teal-500:#188C97;
+    --aqua:#20D9BE;
+    --aqua-deep:#0FAE9B;
+    --gold:#C79A2B;
+    --gold-light:#E7C766;
+    --pearl:#F6FAF8;
+    --pearl-card:#ECF5F1;
+    --white:#FFFFFF;
+    --line:rgba(7,44,51,.13);
+    --ink-soft:rgba(7,44,51,.66);
+    --shadow: 0 20px 50px -25px rgba(7,44,51,.35);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    background:var(--pearl);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+  h1,h2,h3,h4{font-family:'Fraunces',serif; font-weight:600; letter-spacing:-.01em; color:var(--ink);}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--teal-700); font-weight:600;
+    display:inline-flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{content:""; width:22px; height:1.5px; background:var(--gold); display:inline-block;}
+  section{position:relative;}
+  .section-pad{padding:118px 0;}
+  @media(max-width:900px){.section-pad{padding:76px 0;}}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- scale pattern (signature motif) ---------- */
+  .scale-band{ height:34px; width:100%; }
+  .scale-band svg{width:100%; height:100%; display:block;}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(246,250,248,.82); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+    transition:background .3s;
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 32px; max-width:1180px; margin:0 auto;}
+  .brand{display:flex; align-items:center; gap:10px; font-family:'Fraunces',serif; font-weight:700; font-size:18px; color:var(--ink);}
+  .brand-mark{width:34px; height:34px; flex-shrink:0;}
+  .brand-sub{display:block; font-family:'Inter',sans-serif; font-weight:500; font-size:10px; letter-spacing:.08em; color:var(--ink-soft); text-transform:uppercase; margin-top:1px;}
+  nav.links{display:flex; gap:34px; font-size:14.5px; font-weight:500;}
+  nav.links a{position:relative; color:var(--ink); padding:4px 0;}
+  nav.links a::after{content:""; position:absolute; left:0; bottom:-2px; width:0; height:1.5px; background:var(--aqua-deep); transition:width .25s ease;}
+  nav.links a:hover::after{width:100%;}
+  .nav-cta{
+    background:var(--ink); color:var(--pearl); font-size:13.5px; font-weight:600;
+    padding:11px 22px; border-radius:999px; letter-spacing:.01em;
+    transition:transform .25s ease, background .25s ease;
+  }
+  .nav-cta:hover{background:var(--teal-700); transform:translateY(-1px);}
+  .burger{display:none; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none;}
+  .burger span{width:24px; height:2px; background:var(--ink);}
+  @media(max-width:880px){
+    nav.links, .nav-cta{display:none;}
+    .burger{display:flex;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:172px 0 0 0;
+    background:
+      radial-gradient(1100px 600px at 82% -8%, rgba(32,217,190,.18), transparent 60%),
+      radial-gradient(700px 500px at 5% 15%, rgba(199,154,43,.10), transparent 55%),
+      var(--pearl);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center;
+    padding-bottom:80px;
+  }
+  @media(max-width:980px){.hero-grid{grid-template-columns:1fr; padding-bottom:40px;}}
+  .patent-chip{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--white); border:1px solid var(--line); border-radius:999px;
+    padding:7px 14px 7px 8px; box-shadow:var(--shadow); margin-bottom:26px;
+  }
+  .patent-chip .dot{width:22px; height:22px; border-radius:50%; background:linear-gradient(135deg,var(--gold-light),var(--gold)); display:flex; align-items:center; justify-content:center; font-size:11px;}
+  .patent-chip span{font-size:12.5px; font-weight:600; color:var(--teal-900);}
+  .hero h1{
+    font-size:clamp(38px,5.1vw,62px); line-height:1.06; font-weight:600; color:var(--ink);
+    margin-bottom:24px;
+  }
+  .hero h1 em{font-style:normal; color:var(--teal-700); background:linear-gradient(180deg,transparent 62%, rgba(32,217,190,.35) 62%);}
+  .hero p.lead{font-size:17.5px; color:var(--ink-soft); max-width:520px; margin-bottom:36px;}
+  .cta-row{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:9px; font-weight:600; font-size:14.5px;
+    padding:15px 26px; border-radius:999px; transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
+    border:1px solid transparent; cursor:pointer;
+  }
+  .btn-primary{background:var(--ink); color:var(--pearl); box-shadow:0 14px 30px -14px rgba(7,44,51,.55);}
+  .btn-primary:hover{transform:translateY(-2px); background:var(--teal-900);}
+  .btn-ghost{border-color:var(--line); color:var(--ink); background:var(--white);}
+  .btn-ghost:hover{border-color:var(--teal-500); transform:translateY(-2px);}
+
+  .hero-visual{position:relative; height:460px;}
+  .scale-orb{
+    position:absolute; inset:0; border-radius:36px; overflow:hidden;
+    background:linear-gradient(160deg,var(--teal-900),var(--teal-700) 55%, var(--aqua-deep));
+    box-shadow:0 40px 80px -30px rgba(7,44,51,.55);
+  }
+  .scale-orb svg{position:absolute; inset:0; width:100%; height:100%;}
+  .float-card{
+    position:absolute; background:var(--white); border-radius:16px; padding:16px 18px;
+    box-shadow:0 24px 50px -22px rgba(7,44,51,.45); border:1px solid var(--line);
+  }
+  .float-card.f1{top:-18px; left:-24px; min-width:190px;}
+  .float-card.f2{bottom:-22px; right:-18px; min-width:210px;}
+  .float-card .k{font-family:'JetBrains Mono',monospace; font-size:26px; font-weight:700; color:var(--teal-900);}
+  .float-card .l{font-size:11.5px; color:var(--ink-soft); margin-top:2px; letter-spacing:.02em;}
+  @media(max-width:980px){.hero-visual{height:340px; margin-top:20px;} .float-card{display:none;}}
+
+  .stat-strip{
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    background:var(--white);
+  }
+  .stat-strip .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:0;}
+  .stat-item{padding:30px 24px; text-align:left; border-left:1px solid var(--line);}
+  .stat-item:first-child{border-left:none;}
+  .stat-item .num{font-family:'JetBrains Mono',monospace; font-size:28px; font-weight:700; color:var(--teal-900);}
+  .stat-item .lab{font-size:12.5px; color:var(--ink-soft); margin-top:4px;}
+  @media(max-width:780px){.stat-strip .wrap{grid-template-columns:repeat(2,1fr);} .stat-item{border-left:none; border-top:1px solid var(--line);} .stat-item:nth-child(odd){border-left:none;}}
+
+  /* ---------- section heads ---------- */
+  .head-block{max-width:640px; margin-bottom:56px;}
+  .head-block h2{font-size:clamp(28px,3.4vw,40px); margin:14px 0 16px;}
+  .head-block p{color:var(--ink-soft); font-size:16px;}
+
+  /* ---------- LATAR BELAKANG (flow) ---------- */
+  .flow-wrap{background:var(--teal-900); position:relative; color:var(--pearl);}
+  .flow-wrap .head-block h2, .flow-wrap .head-block p{color:var(--pearl);}
+  .flow-wrap .head-block p{color:rgba(246,250,248,.72);}
+  .flow-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px;}
+  @media(max-width:980px){.flow-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.flow-grid{grid-template-columns:1fr;}}
+  .flow-card{
+    background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.14);
+    border-radius:18px; padding:26px 22px; position:relative;
+    backdrop-filter:blur(6px);
+  }
+  .flow-card .n{font-family:'JetBrains Mono',monospace; color:var(--aqua); font-size:13px; font-weight:600; letter-spacing:.06em;}
+  .flow-card h4{color:var(--pearl); font-size:17px; margin:14px 0 8px; font-weight:600;}
+  .flow-card p{color:rgba(246,250,248,.68); font-size:14px;}
+  .flow-arrow{display:none;}
+  @media(min-width:981px){
+    .flow-card:not(:last-child)::after{
+      content:"→"; position:absolute; right:-22px; top:50%; transform:translateY(-50%);
+      color:var(--aqua); font-size:18px; opacity:.7;
+    }
+  }
+
+  /* ---------- POSITIONING pillars ---------- */
+  .pillars{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  @media(max-width:900px){.pillars{grid-template-columns:1fr;}}
+  .pillar{
+    background:var(--white); border:1px solid var(--line); border-radius:20px; padding:32px 28px;
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .pillar:hover{transform:translateY(-6px); box-shadow:var(--shadow);}
+  .pillar .ic{width:46px; height:46px; margin-bottom:20px;}
+  .pillar h3{font-size:19px; margin-bottom:10px;}
+  .pillar p{color:var(--ink-soft); font-size:14.5px;}
+  .pillar .neg{font-size:12.5px; color:var(--teal-500); font-weight:600; margin-top:12px; font-family:'JetBrains Mono',monospace;}
+
+  /* ---------- PRODUCT ---------- */
+  .product-section{background:var(--pearl-card);}
+  .product-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:64px; align-items:center;}
+  @media(max-width:960px){.product-grid{grid-template-columns:1fr;}}
+  .product-visual{position:relative;}
+  .jar{
+    width:100%; aspect-ratio:1/1.05; border-radius:28px; position:relative; overflow:hidden;
+    background:linear-gradient(150deg,#fff,var(--pearl-card));
+    border:1px solid var(--line); box-shadow:var(--shadow);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .feat-list{display:flex; flex-direction:column; gap:2px; margin-top:28px;}
+  .feat-row{display:flex; gap:16px; padding:18px 0; border-top:1px solid var(--line);}
+  .feat-row:last-child{border-bottom:1px solid var(--line);}
+  .feat-row .fi{width:34px; height:34px; border-radius:10px; background:var(--teal-900); flex-shrink:0; display:flex; align-items:center; justify-content:center;}
+  .feat-row .ft strong{display:block; font-size:15.5px; margin-bottom:3px;}
+  .feat-row .ft span{font-size:13.5px; color:var(--ink-soft);}
+
+  /* ---------- APLIKASI INDUSTRI ---------- */
+  .app-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  @media(max-width:900px){.app-grid{grid-template-columns:1fr;}}
+  .app-card{
+    border-radius:20px; padding:0; overflow:hidden; border:1px solid var(--line); background:var(--white);
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .app-card:hover{transform:translateY(-6px); box-shadow:var(--shadow);}
+  .app-top{height:118px; position:relative; display:flex; align-items:flex-end; padding:18px 22px;}
+  .app-top.c1{background:linear-gradient(135deg,var(--teal-900),var(--teal-500));}
+  .app-top.c2{background:linear-gradient(135deg,#0C3D46,var(--aqua-deep));}
+  .app-top.c3{background:linear-gradient(135deg,var(--teal-700),var(--gold));}
+  .app-top span{color:#fff; font-family:'Fraunces',serif; font-weight:600; font-size:20px;}
+  .app-body{padding:22px 22px 26px;}
+  .app-body li{font-size:14px; color:var(--ink-soft); padding:8px 0 8px 22px; position:relative; border-top:1px solid var(--line);}
+  .app-body li:first-child{border-top:none;}
+  .app-body li::before{content:"—"; position:absolute; left:0; color:var(--gold);}
+
+  /* ---------- RISET / DATA ---------- */
+  .research-section{background:var(--ink); color:var(--pearl);}
+  .research-section .eyebrow{color:var(--aqua);}
+  .research-section .eyebrow::before{background:var(--aqua);}
+  .research-section .head-block h2{color:var(--pearl);}
+  .research-section .head-block p{color:rgba(246,250,248,.66);}
+  .research-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:56px;}
+  @media(max-width:960px){.research-grid{grid-template-columns:1fr;}}
+  .yield-card{background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); border-radius:22px; padding:30px;}
+  .yield-title{font-size:13px; color:rgba(246,250,248,.6); margin-bottom:20px; font-family:'JetBrains Mono',monospace; letter-spacing:.05em;}
+  .yield-bar-wrap{margin-bottom:22px;}
+  .yield-bar-label{display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:8px;}
+  .yield-bar-label b{font-family:'JetBrains Mono',monospace; color:var(--aqua);}
+  .yield-track{height:14px; background:rgba(255,255,255,.09); border-radius:999px; overflow:hidden; display:flex;}
+  .yield-fill{height:100%; border-radius:999px;}
+  .yield-total{
+    margin-top:26px; padding-top:22px; border-top:1px dashed rgba(255,255,255,.2);
+    display:flex; align-items:baseline; gap:12px;
+  }
+  .yield-total .big{font-family:'JetBrains Mono',monospace; font-size:44px; font-weight:700; color:#fff;}
+  .yield-total .txt{font-size:13.5px; color:rgba(246,250,248,.6); max-width:220px;}
+
+  .amino-card{background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); border-radius:22px; padding:30px;}
+  .amino-row{display:grid; grid-template-columns:120px 1fr 46px; align-items:center; gap:12px; margin-bottom:14px;}
+  .amino-row .name{font-size:13.5px; color:rgba(246,250,248,.85);}
+  .amino-track{height:9px; background:rgba(255,255,255,.09); border-radius:999px; overflow:hidden;}
+  .amino-fill{height:100%; background:linear-gradient(90deg,var(--gold),var(--aqua)); border-radius:999px;}
+  .amino-row .pct{font-family:'JetBrains Mono',monospace; font-size:12.5px; color:rgba(246,250,248,.6); text-align:right;}
+
+  .quality-mini{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:20px;}
+  .qmini{background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:18px;}
+  .qmini .num{font-family:'JetBrains Mono',monospace; font-size:22px; color:var(--aqua); font-weight:700;}
+  .qmini .lab{font-size:12px; color:rgba(246,250,248,.6); margin-top:4px;}
+
+  .source-note{margin-top:24px; font-size:12.5px; color:rgba(246,250,248,.5); border-top:1px solid rgba(255,255,255,.12); padding-top:16px;}
+
+  /* ---------- KEUNGGULAN ---------- */
+  .adv-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:2px; background:var(--line); border:1px solid var(--line); border-radius:20px; overflow:hidden;}
+  @media(max-width:900px){.adv-grid{grid-template-columns:1fr;}}
+  .adv-item{background:var(--white); padding:32px 28px;}
+  .adv-item h4{font-size:16.5px; margin-bottom:8px;}
+  .adv-item p{font-size:13.8px; color:var(--ink-soft);}
+  .adv-item .idx{font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--gold); font-weight:700; margin-bottom:14px; display:block;}
+
+  /* ---------- KEMITRAAN ---------- */
+  .partner-section{background:var(--pearl-card);}
+  .partner-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  @media(max-width:900px){.partner-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.partner-grid{grid-template-columns:1fr;}}
+  .partner-chip{
+    background:var(--white); border:1px solid var(--line); border-radius:16px; padding:22px;
+    transition:border-color .25s ease, transform .25s ease;
+  }
+  .partner-chip:hover{border-color:var(--aqua-deep); transform:translateY(-3px);}
+  .partner-chip .pn{font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--teal-500); margin-bottom:10px; display:block;}
+  .partner-chip h4{font-size:15.5px; font-weight:600;}
+
+  /* ---------- INVESTASI ---------- */
+  .invest-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px;}
+  @media(max-width:900px){.invest-grid{grid-template-columns:1fr;}}
+  .invest-list li{display:flex; gap:14px; padding:16px 0; border-top:1px solid var(--line); font-size:14.8px; color:var(--ink-soft);}
+  .invest-list li:first-child{border-top:none;}
+  .invest-list b{color:var(--ink); font-weight:600;}
+  .invest-list .num{font-family:'JetBrains Mono',monospace; color:var(--gold); font-weight:700; flex-shrink:0;}
+
+  /* ---------- MILESTONE ---------- */
+  .mile-wrap{background:var(--teal-900); color:var(--pearl);}
+  .mile-wrap .head-block h2, .mile-wrap .head-block p{color:var(--pearl);}
+  .mile-wrap .head-block p{color:rgba(246,250,248,.7);}
+  .mile-track{display:grid; grid-template-columns:repeat(4,1fr); gap:20px;}
+  @media(max-width:960px){.mile-track{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.mile-track{grid-template-columns:1fr;}}
+  .mile-card{background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.14); border-radius:18px; padding:24px 20px; min-height:180px; display:flex; flex-direction:column; justify-content:space-between;}
+  .mile-card .tag{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--aqua); letter-spacing:.08em; text-transform:uppercase;}
+  .mile-card p{font-size:14px; color:rgba(246,250,248,.85); margin-top:14px;}
+
+  /* ---------- CTA / CONTACT ---------- */
+  .cta-final{
+    background:linear-gradient(135deg,var(--teal-900),var(--ink));
+    border-radius:32px; padding:64px; color:var(--pearl); position:relative; overflow:hidden;
+    display:grid; grid-template-columns:1fr .9fr; gap:48px; align-items:center;
+  }
+  @media(max-width:900px){.cta-final{grid-template-columns:1fr; padding:40px 26px;}}
+  .cta-final h2{color:#fff; font-size:clamp(26px,3.4vw,36px); margin-bottom:16px;}
+  .cta-final p{color:rgba(246,250,248,.72); font-size:15.5px; max-width:420px; margin-bottom:28px;}
+  .form-card{background:var(--pearl); border-radius:20px; padding:28px; color:var(--ink);}
+  .form-card h4{font-size:15px; margin-bottom:16px;}
+  .form-row{margin-bottom:12px;}
+  .form-row label{font-size:12px; color:var(--ink-soft); display:block; margin-bottom:6px; font-weight:600;}
+  .form-row input, .form-row select, .form-row textarea{
+    width:100%; padding:11px 13px; border-radius:10px; border:1px solid var(--line);
+    font-family:'Inter',sans-serif; font-size:14px; background:#fff; color:var(--ink);
+  }
+  .form-row textarea{resize:vertical; min-height:70px;}
+  .form-submit{
+    width:100%; padding:13px; border-radius:10px; border:none; background:var(--ink); color:#fff;
+    font-weight:600; font-size:14px; cursor:pointer; margin-top:6px; transition:background .2s;
+  }
+  .form-submit:hover{background:var(--teal-700);}
+  .form-success{display:none; text-align:center; padding:20px 6px; font-size:14px; color:var(--teal-700); font-weight:600;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink); color:rgba(246,250,248,.6); padding:56px 0 30px;}
+  .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; padding-bottom:36px; border-bottom:1px solid rgba(255,255,255,.1);}
+  @media(max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+  .foot-brand{color:#fff; font-family:'Fraunces',serif; font-weight:700; font-size:19px; margin-bottom:10px;}
+  .foot-grid h5{color:#fff; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:14px; font-family:'JetBrains Mono',monospace;}
+  .foot-grid li{padding:5px 0; font-size:14px;}
+  .foot-bottom{padding-top:24px; display:flex; justify-content:space-between; font-size:12.5px; flex-wrap:wrap; gap:10px;}
+
+  .badge-hki{
+    display:inline-flex; align-items:center; gap:8px; background:rgba(199,154,43,.12); border:1px solid rgba(199,154,43,.4);
+    color:var(--gold); padding:6px 13px; border-radius:999px; font-size:12px; font-weight:700; font-family:'JetBrains Mono',monospace;
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header>
+  <div class="nav">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="19" fill="#0A4750"/>
+        <path d="M8 22c3-6 8-10 12-10s9 4 12 10c-3-2-7-3-12-3s-9 1-12 3z" fill="#20D9BE"/>
+        <path d="M8 22c3 5 8 9 12 9s9-4 12-9c-3 2-7 3-12 3s-9-1-12-3z" fill="#C79A2B" opacity=".85"/>
+      </svg>
+      <span>MEGA AMINA<span class="brand-sub">Mustofa Andalan</span></span>
+    </div>
+    <nav class="links">
+      <a href="#latar">Latar Belakang</a>
+      <a href="#produk">Produk</a>
+      <a href="#riset">Riset</a>
+      <a href="#kemitraan">Kemitraan</a>
+      <a href="#investasi">Investasi</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a href="#kontak" class="nav-cta">Jajaki Kemitraan</a>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <div class="patent-chip">
+        <span class="dot">🏅</span>
+        <span>Pemegang Paten Sederhana Pertama di Indonesia untuk Kolagen Sisik Ikan Lemuru</span>
+      </div>
+      <h1>Kolagen Marine Murni, Lahir dari <em>Limbah Sisik Ikan</em> Ujung Timur Jawa</h1>
+      <p class="lead">PT Mega Amina Mustofa Andalan mengubah hasil samping industri perikanan Muncar, Banyuwangi menjadi bahan baku collagen kelas industri — berbasis teknologi berpaten, siap memasok kebutuhan kosmetik, farmasi, dan nutraceutical.</p>
+      <div class="cta-row">
+        <a href="#kemitraan" class="btn btn-primary">Jajaki Model Kemitraan →</a>
+        <a href="#riset" class="btn btn-ghost">Lihat Dasar Riset Ilmiah</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal in">
+      <div class="scale-orb" id="heroOrb">
+        <img src="assets/product1.png"/>
+      </div>
+      <div class="float-card f1">
+        <div class="k">26.7%</div>
+        <div class="l">Total rendemen kolagen (ASC + BSC) hasil riset laboratorium</div>
+      </div>
+      <div class="float-card f2">
+        <div class="k">500kg–1T</div>
+        <div class="l">Kapasitas produksi rutin per bulan, saat ini</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scale-band" aria-hidden="true">
+    <img src="assets/product1.png"/>
+  </div>
+
+  <div class="stat-strip">
+    <div class="wrap">
+      <div class="stat-item"><div class="num">16.84%</div><div class="lab">Rendemen ASC optimal (0,9M asam asetat, 4M NaCl)</div></div>
+      <div class="stat-item"><div class="num">&lt;1%</div><div class="lab">Kadar abu — memenuhi standar mutu SNI kolagen</div></div>
+      <div class="stat-item"><div class="num">18%</div><div class="lab">Proporsi glisin — asam amino dominan pembentuk struktur</div></div>
+      <div class="stat-item"><div class="num">1st</div><div class="lab">Paten sederhana kolagen sisik lemuru pertama di RI</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LATAR BELAKANG ============ -->
+<section class="flow-wrap section-pad" id="latar">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Latar Belakang</span>
+      <h2>Dari Kekayaan Bahari Menuju Peluang Industri</h2>
+      <p>Indonesia memiliki kekayaan bahari luar biasa berupa ikan lemuru yang melimpah di perairan nusantara dan kaya kandungan Omega-3 — membuka potensi besar sebagai bahan baku produk kesehatan.</p>
+    </div>
+    <div class="flow-grid">
+      <div class="flow-card reveal">
+        <span class="n">01 — Produksi</span>
+        <h4>Peningkatan Hasil Tangkapan</h4>
+        <p>Naiknya produksi ikan lemuru turut meningkatkan volume limbah sisik ikan yang selama ini kurang termanfaatkan.</p>
+      </div>
+      <div class="flow-card reveal">
+        <span class="n">02 — Pemanfaatan</span>
+        <h4>Limbah Menjadi Bahan Baku</h4>
+        <p>Limbah sisik ikan berpotensi besar dimanfaatkan sebagai bahan baku utama pembuatan kolagen bermutu tinggi.</p>
+      </div>
+      <div class="flow-card reveal">
+        <span class="n">03 — Sterilisasi</span>
+        <h4>Proses Bersih & Terstandar</h4>
+        <p>Sisik ikan disterilisasi melalui proses pretreatment sebelum diekstraksi menjadi kolagen siap formulasi.</p>
+      </div>
+      <div class="flow-card reveal">
+        <span class="n">04 — Ekstraksi</span>
+        <h4>Kolagen Kelas Industri</h4>
+        <p>Hasil ekstraksi berbasis riset menghasilkan marine collagen murni, siap menjadi bahan baku strategis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POSITIONING ============ -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Positioning Kami</span>
+      <h2>Bukan Sekadar Produsen, Kami Mitra Pertumbuhan</h2>
+      <p>Di tengah meningkatnya kebutuhan global akan bahan baku collagen berkualitas tinggi, kami hadir menjawab tantangan keterbatasan sumber terpercaya, konsistensi mutu, dan transparansi proses produksi.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <svg class="ic" viewBox="0 0 46 46" fill="none"><circle cx="23" cy="23" r="22" fill="#ECF5F1"/><path d="M23 12v22M14 18l9-6 9 6M14 30l9 6 9-6" stroke="#0A4750" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Produsen Collagen Murni Berbasis Riset</h3>
+        <p>Diekstraksi melalui teknologi berpaten, bukan sekadar distributor bahan campuran.</p>
+        <div class="neg">Bukan sekadar distributor campuran</div>
+      </div>
+      <div class="pillar reveal">
+        <svg class="ic" viewBox="0 0 46 46" fill="none"><circle cx="23" cy="23" r="22" fill="#ECF5F1"/><path d="M14 30l6-12 6 8 6-14" stroke="#0A4750" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="30" r="2" fill="#C79A2B"/><circle cx="32" cy="12" r="2" fill="#C79A2B"/></svg>
+        <h3>Mitra Industri, Bukan Hanya Supplier</h3>
+        <p>Merancang skema kerja sama fleksibel yang menguntungkan kedua belah pihak jangka panjang.</p>
+        <div class="neg">Fokus pada nilai jangka panjang</div>
+      </div>
+      <div class="pillar reveal">
+        <svg class="ic" viewBox="0 0 46 46" fill="none"><circle cx="23" cy="23" r="22" fill="#ECF5F1"/><path d="M15 27l8-14 8 14z" stroke="#0A4750" stroke-width="2" stroke-linejoin="round"/><path d="M15 27h16" stroke="#0A4750" stroke-width="2"/></svg>
+        <h3>Peluang Investasi Biomaterial</h3>
+        <p>Bukan sekadar pabrik produksi — perusahaan berfokus menciptakan nilai jangka panjang bagi mitra bisnis.</p>
+        <div class="neg">Bukan sekadar pabrik produksi</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUK ============ -->
+<section class="product-section section-pad" id="produk">
+  <div class="wrap">
+    <div class="product-grid">
+      <div class="product-visual reveal">
+        <div class="jar">
+          <<img src="assets/product1.png"/>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Produk Unggulan</span>
+        <h2 style="font-size:clamp(26px,3.2vw,36px); margin:14px 0 14px;">Lemuru Marine Bio Collagen</h2>
+        <p style="color:var(--ink-soft); font-size:16px; max-width:520px;">Marine collagen bubuk murni yang dihasilkan melalui proses ekstraksi berbasis penelitian dan telah memperoleh perlindungan paten sederhana — dirancang sebagai fondasi formulasi produk bernilai tinggi, bukan produk konsumsi akhir biasa.</p>
+        <div class="feat-list">
+          <div class="feat-row">
+            <div class="fi"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 9l4 4 10-10" stroke="#20D9BE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="ft"><strong>100% Collagen Murni</strong><span>Tanpa campuran bahan lain, murni hasil ekstraksi sisik ikan lemuru.</span></div>
+          </div>
+          <div class="feat-row">
+            <div class="fi"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 9l4 4 10-10" stroke="#20D9BE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="ft"><strong>Bahan Baku Stabil & Berkelanjutan</strong><span>Bersumber dari limbah industri perikanan yang melimpah dan rutin.</span></div>
+          </div>
+          <div class="feat-row">
+            <div class="fi"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 9l4 4 10-10" stroke="#20D9BE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="ft"><strong>Konsistensi Produksi Rutin</strong><span>Proses produksi berjalan stabil dengan kapasitas nyata setiap bulan.</span></div>
+          </div>
+          <div class="feat-row">
+            <div class="fi"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 9l4 4 10-10" stroke="#20D9BE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="ft"><strong>Fleksibel untuk Formulasi Industri</strong><span>Menyesuaikan kebutuhan formulasi kosmetik, farmasi, dan nutraceutical.</span></div>
+          </div>
+          <div class="feat-row">
+            <div class="fi"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 9l4 4 10-10" stroke="#20D9BE" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="ft"><strong>Cocok untuk Skala Produksi Besar</strong><span>Siap mendukung kebutuhan volume tinggi mitra industri.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APLIKASI INDUSTRI ============ -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Aplikasi Industri</span>
+      <h2>Satu Bahan Baku, Tiga Sektor Bernilai Tinggi</h2>
+      <p>Kami memahami kebutuhan industri akan stabilitas pasokan, transparansi kualitas, dan hubungan bisnis yang profesional.</p>
+    </div>
+    <div class="app-grid">
+      <div class="app-card reveal">
+        <div class="app-top c1"><span>Kosmetik</span></div>
+        <div class="app-body">
+          <ul>
+            <li>Diferensiasi produk premium</li>
+            <li>Klaim bahan baku berkualitas tinggi</li>
+            <li>Fleksibilitas formulasi anti-aging</li>
+          </ul>
+        </div>
+      </div>
+      <div class="app-card reveal">
+        <div class="app-top c2"><span>Farmasi</span></div>
+        <div class="app-body">
+          <ul>
+            <li>Basis formulasi suplemen kesehatan</li>
+            <li>Potensi pengembangan terapi regeneratif</li>
+            <li>Konsistensi pasokan bahan baku</li>
+          </ul>
+        </div>
+      </div>
+      <div class="app-card reveal">
+        <div class="app-top c3"><span>Nutraceutical</span></div>
+        <div class="app-body">
+          <ul>
+            <li>Produk kesehatan bernilai tambah</li>
+            <li>Market positioning premium</li>
+            <li>Dukungan branding bahan aktif</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RISET / DATA ============ -->
+<section class="research-section section-pad" id="riset">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Dasar Ilmiah</span>
+      <h2>Divalidasi Riset & Jurnal Internasional</h2>
+      <p>Diteliti bersama Departemen Teknik Kimia, Institut Teknologi Sepuluh Nopember (ITS) Surabaya — kolagen sisik ikan lemuru diekstraksi dengan metode kombinasi Asam-Enzim (Astutik & Juliastuti).</p>
+    </div>
+    <div class="research-grid">
+      <div class="yield-card reveal">
+        <div class="yield-title">RENDEMEN EKSTRAKSI OPTIMAL — 0,9M ASAM ASETAT · 4M NaCl</div>
+        <div class="yield-bar-wrap">
+          <div class="yield-bar-label"><span>Acid Soluble Collagen (ASC)</span><b>16,84%</b></div>
+          <div class="yield-track"><div class="yield-fill" style="width:63%; background:linear-gradient(90deg,#20D9BE,#0FAE9B);"></div></div>
+        </div>
+        <div class="yield-bar-wrap">
+          <div class="yield-bar-label"><span>Bromelain Soluble Collagen (BSC)</span><b>9,86%</b></div>
+          <div class="yield-track"><div class="yield-fill" style="width:37%; background:linear-gradient(90deg,#C79A2B,#E7C766);"></div></div>
+        </div>
+        <div class="yield-total">
+          <div class="big">26,7%</div>
+          <div class="txt">Total rendemen kolagen gabungan — lebih tinggi dari rentang riset sejenis pada kolagen ikan lain (12–20%).</div>
+        </div>
+        <div class="quality-mini">
+          <div class="qmini"><div class="num">3,6%</div><div class="lab">Rata-rata kadar air (standar SNI &lt; 12%)</div></div>
+          <div class="qmini"><div class="num">0,52%</div><div class="lab">Rata-rata kadar abu (standar SNI &lt; 1%)</div></div>
+        </div>
+      </div>
+      <div class="amino-card reveal">
+        <div class="yield-title">KOMPOSISI ASAM AMINO DOMINAN (ASC)</div>
+        <div class="amino-row"><span class="name">Glutamic acid</span><div class="amino-track"><div class="amino-fill" style="width:100%"></div></div><span class="pct">18,3%</span></div>
+        <div class="amino-row"><span class="name">Glycine</span><div class="amino-track"><div class="amino-fill" style="width:85%"></div></div><span class="pct">15,6%</span></div>
+        <div class="amino-row"><span class="name">Proline</span><div class="amino-track"><div class="amino-fill" style="width:56%"></div></div><span class="pct">10,3%</span></div>
+        <div class="amino-row"><span class="name">Alanine</span><div class="amino-track"><div class="amino-fill" style="width:53%"></div></div><span class="pct">9,6%</span></div>
+        <div class="amino-row"><span class="name">Aspartic acid</span><div class="amino-track"><div class="amino-fill" style="width:39%"></div></div><span class="pct">7,2%</span></div>
+        <p style="font-size:13px; color:rgba(246,250,248,.6); margin-top:18px;">Glisin tetap menjadi asam amino dominan (±18% pada BSC) — menegaskan struktur triple helix kolagen khas, dikonfirmasi lebih lanjut melalui analisis FTIR pada gugus amide A, B, I, II, dan III.</p>
+        <div class="source-note">Sumber: Astutik & S. R. Juliastuti, "Isolation of Collagen from Lemuru Fish Scale Using Acid-Enzyme Combination Extraction Method," Dept. Teknik Kimia, Institut Teknologi Sepuluh Nopember.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEUNGGULAN ============ -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Keunggulan Kompetitif</span>
+      <h2>Fondasi Operasional yang Kokoh</h2>
+    </div>
+    <div class="adv-grid reveal">
+      <div class="adv-item"><span class="idx">01</span><h4>Teknologi Terlindungi HKI</h4><p>Paten sederhana memberikan diferensiasi dan keamanan kompetitif jangka panjang.</p></div>
+      <div class="adv-item"><span class="idx">02</span><h4>Sumber Bahan Baku Melimpah</h4><p>Mengurangi risiko gangguan produksi berkat pasokan limbah sisik ikan yang konsisten.</p></div>
+      <div class="adv-item"><span class="idx">03</span><h4>Kapasitas Produksi Nyata</h4><p>500 Kg – 1 Ton per bulan berjalan rutin pada kondisi produksi saat ini.</p></div>
+      <div class="adv-item"><span class="idx">04</span><h4>Lokasi Produksi Strategis</h4><p>Berada dekat sumber biomaterial laut di kawasan Muncar, Banyuwangi.</p></div>
+      <div class="adv-item"><span class="idx">05</span><h4>Skalabilitas Tinggi</h4><p>Siap ekspansi kapasitas produksi dengan dukungan investasi lanjutan.</p></div>
+      <div class="adv-item"><span class="idx">06</span><h4>Model Bisnis B2B Stabil</h4><p>Berorientasi kemitraan industri jangka panjang, bukan penjualan konsumen akhir.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEMITRAAN ============ -->
+<section class="partner-section section-pad" id="kemitraan">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Model Kemitraan</span>
+      <h2>Skema Kerja Sama yang Fleksibel</h2>
+      <p>Kami merancang skema kerja sama yang menguntungkan kedua belah pihak, disesuaikan dengan kebutuhan mitra industri maupun investor.</p>
+    </div>
+    <div class="partner-grid">
+      <div class="partner-chip reveal"><span class="pn">01</span><h4>Supply Bahan Baku Jangka Panjang</h4></div>
+      <div class="partner-chip reveal"><span class="pn">02</span><h4>Kontrak Manufaktur</h4></div>
+      <div class="partner-chip reveal"><span class="pn">03</span><h4>Private Formulation</h4></div>
+      <div class="partner-chip reveal"><span class="pn">04</span><h4>Joint Product Development</h4></div>
+      <div class="partner-chip reveal"><span class="pn">05</span><h4>Lisensi Teknologi</h4></div>
+      <div class="partner-chip reveal"><span class="pn">06</span><h4>Joint Venture Produksi</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INVESTASI ============ -->
+<section class="section-pad" id="investasi">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Peluang Investasi</span>
+      <h2>Leverage Strategis di Sektor Hulu Biomaterial</h2>
+      <p>Industri collagen global berada dalam tren pertumbuhan yang kuat. Posisi kami di sektor hulu bahan baku memberikan leverage strategis yang signifikan.</p>
+    </div>
+    <div class="invest-grid">
+      <div class="reveal">
+        <h3 style="font-size:17px; margin-bottom:16px;">Faktor Peningkat Nilai Investasi</h3>
+        <ul class="invest-list">
+          <li><span class="num mono">01</span><span><b>Produk berbasis teknologi terlindungi</b> — keunggulan kompetitif dari paten sederhana.</span></li>
+          <li><span class="num mono">02</span><span><b>Margin sektor biomaterial tinggi</b> dibanding komoditas perikanan konvensional.</span></li>
+          <li><span class="num mono">03</span><span><b>Sumber daya lokal berkelanjutan</b> dari limbah industri perikanan Banyuwangi.</span></li>
+          <li><span class="num mono">04</span><span><b>Potensi ekspansi pasar ekspor</b> seiring permintaan global bahan baku collagen.</span></li>
+          <li><span class="num mono">05</span><span><b>Model bisnis B2B yang stabil</b> berbasis kemitraan jangka panjang.</span></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3 style="font-size:17px; margin-bottom:16px;">Arah Penggunaan Investasi</h3>
+        <ul class="invest-list">
+          <li><span class="num mono">→</span><span><b>Peningkatan kapasitas produksi</b> dari skala saat ini menuju skala industri penuh.</span></li>
+          <li><span class="num mono">→</span><span><b>Modernisasi fasilitas</b> produksi dan laboratorium ekstraksi.</span></li>
+          <li><span class="num mono">→</span><span><b>Sertifikasi internasional</b> untuk memperluas akses pasar formulasi global.</span></li>
+          <li><span class="num mono">→</span><span><b>Ekspansi pasar global</b> menjangkau mitra kosmetik, farmasi, dan nutraceutical dunia.</span></li>
+        </ul>
+        <p style="margin-top:20px; font-size:14px; color:var(--ink-soft);">Kami mencari investor yang tidak hanya berorientasi pada return, tetapi juga pada pertumbuhan industri strategis jangka panjang.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MILESTONE ============ -->
+<section class="mile-wrap section-pad">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <span class="eyebrow">Perjalanan & Pengakuan</span>
+      <h2>Diakui Ekosistem Riset Nasional</h2>
+    </div>
+    <div class="mile-track">
+      <div class="mile-card reveal">
+        <span class="tag mono">HKI</span>
+        <p>Penerimaan Hak Paten Sederhana di Direktorat Jenderal Kekayaan Intelektual — pertama di Indonesia untuk kolagen sisik ikan lemuru.</p>
+      </div>
+      <div class="mile-card reveal">
+        <span class="tag mono">Konsultasi</span>
+        <p>Sowan dan konsultasi bersama mantan Menteri Kesehatan RI, Dr. Terawan, di Jakarta.</p>
+      </div>
+      <div class="mile-card reveal">
+        <span class="tag mono">BRIN</span>
+        <p>Kunjungan ke BRIN Bogor bersama Kepala Riset Vaksin dan Obat untuk pendalaman riset biomaterial.</p>
+      </div>
+      <div class="mile-card reveal">
+        <span class="tag mono">Kunjungan Balik</span>
+        <p>Kepala Riset Vaksin dan Obat BRIN Bogor meninjau langsung pabrik kolagen sisik ikan lemuru di Kabupaten Banyuwangi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA / KONTAK ============ -->
+<section class="section-pad" id="kontak">
+  <div class="wrap">
+    <div class="cta-final reveal">
+      <div>
+        <span class="badge-hki">✓ Terlindungi Hak Kekayaan Intelektual</span>
+        <h2 style="margin-top:18px;">Mari Bangun Ekosistem Collagen Berkelanjutan Bersama</h2>
+        <p>PT Mega Amina Mustofa Andalan mengundang mitra industri dan investor untuk bergabung membangun produksi collagen yang berkelanjutan, kompetitif, dan bernilai global.</p>
+        <div class="cta-row">
+          <a href="#" class="btn btn-primary" style="background:var(--aqua-deep); color:var(--ink);" onclick="return false;">Ajukan Diskusi Kemitraan</a>
+        </div>
+      </div>
+      <div class="form-card">
+        <h4>Kirim Minat Kemitraan / Investasi</h4>
+        <form id="leadForm">
+          <div class="form-row"><label>Nama Lengkap</label><input required type="text" placeholder="Nama Anda"></div>
+          <div class="form-row"><label>Perusahaan / Institusi</label><input required type="text" placeholder="Nama perusahaan"></div>
+          <div class="form-row"><label>Tertarik pada</label>
+            <select>
+              <option>Supply Bahan Baku</option>
+              <option>Kontrak Manufaktur</option>
+              <option>Private Formulation</option>
+              <option>Lisensi Teknologi</option>
+              <option>Investasi</option>
+            </select>
+          </div>
+          <div class="form-row"><label>Pesan</label><textarea placeholder="Ceritakan kebutuhan Anda secara singkat"></textarea></div>
+          <button class="form-submit" type="submit">Kirim Pesan</button>
+        </form>
+        <div class="form-success" id="formSuccess">✓ Terima kasih, pesan Anda telah tercatat. Tim kami akan segera menindaklanjuti.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">PT Mega Amina Mustofa Andalan</div>
+        <p style="max-width:320px; font-size:14px;">Produsen marine collagen murni berbasis riset dari limbah sisik ikan lemuru — Banyuwangi, Jawa Timur, Indonesia.</p>
+      </div>
+      <div>
+        <h5>Jelajahi</h5>
+        <ul>
+          <li><a href="#latar">Latar Belakang</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#riset">Riset Ilmiah</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Kerja Sama</h5>
+        <ul>
+          <li><a href="#kemitraan">Model Kemitraan</a></li>
+          <li><a href="#investasi">Peluang Investasi</a></li>
+          <li><a href="#kontak">Hubungi Kami</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 PT Mega Amina Mustofa Andalan. Hasil Riset Anak Bangsa.</span>
+      <span>Kolagen Limbah Sisik Ikan Lemuru — Paten Sederhana Terdaftar</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.15});
+  revealEls.forEach(el=>io.observe(el));
+
+  // fake form submit
+  const form = document.getElementById('leadForm');
+  const success = document.getElementById('formSuccess');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      form.style.display='none';
+      success.style.display='block';
+    });
+  }
+
+  // mobile burger -> simple smooth toggle (scrolls nav into a simple alert-free menu)
+  const burger = document.getElementById('burger');
+  if(burger){
+    burger.addEventListener('click', ()=>{
+      const links = document.querySelector('nav.links');
+      const isShown = links.style.display === 'flex';
+      links.style.cssText = isShown ? '' : 'display:flex; position:fixed; top:66px; left:0; right:0; background:#F6FAF8; flex-direction:column; padding:20px 32px; gap:18px; border-bottom:1px solid rgba(7,44,51,.13); z-index:99;';
+    });
+  }
+</script>
+</body>
+</html>
